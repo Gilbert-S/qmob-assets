@@ -22,21 +22,21 @@ if ( !(Test-Path -Path $Parser) )
 
 
 
-# if (Test-Path -Path "artifacts/War")
-# {
-#   Write-Host "Cleaning up existing artifacts ..." -ForegroundColor Yellow
-#   Remove-Item -Path "artifacts/War" -Recurse -Force
-# }
+if (Test-Path -Path "artifacts/War")
+{
+  Write-Host "Cleaning up existing artifacts ..." -ForegroundColor Yellow
+  Remove-Item -Path "artifacts/War" -Recurse -Force
+}
 
-# Write-Host "Extracting map hex images from pak ..." -ForegroundColor Blue
-# & $Parser --pak $($Pak) -g GAME_UE4_24 -f "png" --compression oodle -v `
-#   -o "artifacts/"  `
-#   -p "War/Content/Textures/UI/HexMaps/Processed/*"
+Write-Host "Extracting map hex images from pak ..." -ForegroundColor Blue
+& $Parser --pak $($Pak) -g GAME_UE4_24 -f "png" --compression oodle -v `
+  -o "artifacts/"  `
+  -p "War/Content/Textures/UI/HexMaps/Processed/*"
 
-# if ($LASTEXITCODE -ne 0) {
-#   Write-Host "Failed to extract map hex images from pak." -ForegroundColor Red
-#   exit 1
-# }
+if ($LASTEXITCODE -ne 0) {
+  Write-Host "Failed to extract map hex images from pak." -ForegroundColor Red
+  exit 1
+}
 
 
 
