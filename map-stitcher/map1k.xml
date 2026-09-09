@@ -1,0 +1,60 @@
+<!-- <map width="10" height="7" force-height="1776" force-width="2048"> -->
+<map width="10" height="7" force-height="888" force-width="1024">
+	<map x="-1.5" y="0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapKingsCageHex.png</map>
+	<map x="-2.25" y="-.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapWestgateHex.png</map>
+	<map x="-2.25" y=".5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapFarranacCoastHex.png</map>
+	<map x="2.25" y="-.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapEndlessShoreHex.png</map>
+	<map x="2.25" y=".5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapStlicanShelfHex.png</map>
+	<map x="-3.75" y="-.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapOarbreakerHex.png</map>
+	<map x="-3" y="0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapFishermansRowHex.png</map>
+	<map x="-3" y="-1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapStemaLandingHex.png</map>
+	<map x="3" y="1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapGodcroftsHex.png</map>
+	<map x="-1.5" y="-1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapSableportHex.png</map>
+	<map x="3" y="0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapTempestIslandHex.png</map>
+	<map x="2.25" y="-1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapReaversPassHex.png</map>
+	<map x="3.75" y="-.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapTheFingersHex.png</map>
+	<map x="1.5" y="0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapClahstraHex.png</map>
+	<map x="0" y="0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapDeadlandsHex.png</map>
+	<map x="0" y="1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapCallahansPassageHex.png</map>
+	<map x=".75" y=".5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapMarbanHollowHex.png</map>
+	<map x="0" y="-1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapUmbralWildwoodHex.png</map>
+	<map x="-.75" y="1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapMooringCountyHex.png</map>
+	<map x="-.75" y="-1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapHeartlandsHex.png</map>
+	<map x="-.75" y="-.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapLochMorHex.png</map>
+	<map x="-.75" y=".5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapLinnMercyHex.png</map>
+	<map x="0" y="2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapReachingTrailHex.png</map>
+	<map x="-1.5" y="1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapStonecradleHex.png</map>
+	<map x="0" y="-2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapGreatMarchHex.png</map>
+	<map x="1.5" y="-1.0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapAllodsBightHex.png</map>
+	<map x="1.5" y="1.0">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapWeatheredExpanseHex.png</map>
+	<map x=".75" y="-.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapDrownedValeHex.png</map>
+	<map x=".75" y="-1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapShackledChasmHex.png</map>
+	<map x=".75" y="1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapViperPitHex.png</map>
+	<map x="-2.25" y="1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapNevishLineHex.png</map>
+	<map x=".75" y="-2.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapAcrithiaHex.png</map>
+	<map x="-.75" y="-2.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapRedRiverHex.png</map>
+	<map x="-1.5" y="2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapCallumsCapeHex.png</map>
+	<map x="-.75" y="2.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapSpeakingWoodsHex.png</map>
+	<map x="0" y="3">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapBasinSionnachHex.png</map>
+	<map x=".75" y="2.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapHowlCountyHex.png</map>
+	<map x="1.5" y="2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapClansheadValleyHex.png</map>
+	<map x="2.25" y="1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapMorgensCrossingHex.png</map>
+	<map x="1.5" y="-2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapTerminusHex.png</map>
+	<map x="0" y="-3">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapKalokaiHex.png</map>
+	<map x="-1.5" y="-2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapAshFieldsHex.png</map>
+	<map x="-2.25" y="-1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapOriginHex.png</map>
+
+	<!-- Update 1.63 Airborne — Northern (NW outer) regions -->
+	<map x="-3" y="1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapGutterHex.png</map>
+	<map x="-3" y="2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapKuuraStrandHex.png</map>
+	<map x="-3.75" y=".5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapPalantineBermHex.png</map>
+	<map x="-3.75" y="1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapPariPeakHex.png</map>
+	<map x="-4.5" y="1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapOlavisWakeHex.png</map>
+
+	<!-- Update 1.63 Airborne — Southern (SE outer) regions -->
+	<map x="3" y="-1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapWrestaHex.png</map>
+	<map x="3" y="-2">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapOnyxHex.png</map>
+	<map x="3.75" y=".5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapLykosIsleHex.png</map>
+	<map x="3.75" y="-1.5">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapTyrantFoothillsHex.png</map>
+	<map x="4.5" y="-1">file://artifacts/War/Content/Textures/UI/HexMaps/Processed/MapPipersEnclaveHex.png</map>
+</map>
