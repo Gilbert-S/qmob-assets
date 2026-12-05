@@ -2,7 +2,7 @@
 # CUE4Parse.CLI is licensed under the Apache License 2.0.
 
 $settings = @{
-  CUE4ParseVersionTag = 'cli-0.1.9'
+  CUE4ParseVersionTag = 'cli-0.2.0'
   OverwriteExisting   = $false
 }
 
