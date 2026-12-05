@@ -43,7 +43,10 @@ Write-Host "Extracting Item Icons from PAK..." -ForegroundColor Blue
   -p "War/Content/Textures/UI/VehicleIcons/DiveBomberAmmoIcon.uasset" `
   -p "War/Content/Textures/UI/VehicleIcons/LightAAAmmoIcon.uasset" `
   -p "War/Content/Textures/UI/StructureIcons/FuelTankIcon.uasset" `
-  -p "War/Content/Textures/UI/VehicleIcons/OilTankerWarIcon.uasset"
+  -p "War/Content/Textures/UI/VehicleIcons/OilTankerWarIcon.uasset" `
+  -p "War/Content/Slate/Images/ResourceClothIcon.uasset" `
+  -p "War/Content/Textures/UI/VehicleIcons/MiniDepthChargeAmmoIcon.uasset"
+  
 
 
 
